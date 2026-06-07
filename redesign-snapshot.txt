@@ -1,0 +1,20 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e6]: AI Project Planner
+        - heading "Turn an idea into a buildable plan" [level=1] [ref=e7]:
+          - text: Turn an idea into
+          - text: a buildable plan
+        - paragraph [ref=e12]: Describe your app idea below and get a structured, editable project brief with tech stack, data model, build phases, and more.
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: Describe your app idea
+          - textbox "Describe your app idea" [ref=e17]:
+            - /placeholder: e.g. A mobile-friendly app that helps indie hackers track their side project ideas, validate them with a simple scoring system, and generate a roadmap...
+        - button "Generate Brief" [disabled]:
+          - img
+          - text: Generate Brief
+  - button "Open Next.js Dev Tools" [ref=e23] [cursor=pointer]:
+    - img [ref=e24]
+  - alert [ref=e27]
